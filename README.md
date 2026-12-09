@@ -20,8 +20,6 @@ Currently this course page hosts the notes, slides, and various digital scribble
 
 The main course page links directly to the files stored in my other course-specific repositories.
 
-**Heads up:** Some PDFs are massive. If GitHub says `Unable to render`, don't panic. Just hit the **"Download"** button and view it locally.
-
 
 ### ⚠️ Warning: Enter at Your Own Risk ⚠️
 
